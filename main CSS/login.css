@@ -1,0 +1,114 @@
+*{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}body {
+  background: linear-gradient(90deg, #ff6b00, #007bff);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+
+    body {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+}
+.container {
+  text-align: center;
+}
+.head {
+  /* font-family: 'Poppins', sans-serif; */
+  font-size: 2.2rem; /* increase or decrease as needed */
+  font-weight: 700;
+  /* background: linear-gradient(to right, #ff6b00, #0a83ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+  text-align: center;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Optional background or banner behind it */
+.tech-arena-banner {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover animation */
+.tech-arena-title:hover {
+  /* transform: scale(1.05); */
+  text-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+}
+
+.span1 {
+    font-family: 'Orbitrons';
+    color: #ff6b00;
+}
+.span2 {
+    font-family: cursive;
+    color: #0a83ff;
+}
+img {
+    width: 45px;
+    height: 45px;
+    vertical-align: middle;
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+nav ul li {
+    display: inline;
+    margin-right: 30px;
+}
+input {
+  width: 280px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #007bff; /* Blue border */
+  border-radius: 8px;
+  background-color: #f8f9fa; /* Light background */
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+/* When user focuses, change placeholder color */
+input:focus::placeholder {
+  color: #ff6600;
+}
+
+input::placeholder {
+  color: #ff6600; /* Bright blue placeholder */
+  opacity: 1;     /* Ensures full color visibility */
+  font-style: italic;
+  transition: color 0.3s ease;
+}
+input:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 8px #00bcd4;
+  outline: none;
+  background-color: #ffffff;
+}
+button {
+  width: 150px;
+  height: 40px;
+  background: linear-gradient(90deg, #ff6b00, #007bff);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
